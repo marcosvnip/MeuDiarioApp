@@ -26,3 +26,5 @@ npx create-expo-app@latest MeuDiarioApp --template blank
 ## 4. Prints da tela funcionando
 ![Tela do app funcionando](./prints/tela1.png)
 
+
+Entrega da Atividade 01.
